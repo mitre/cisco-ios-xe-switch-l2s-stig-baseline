@@ -1,0 +1,5 @@
+# Development tools for this profile; `mise install` sets them up (https://mise.jdx.dev).
+# Pinned to the latest stable Ruby at the time of writing. Bump deliberately; bundle
+# `inspec`/`cinc-auditor` gems (Gemfile) are what actually run the profile.
+[tools]
+ruby = "3.4.13"
